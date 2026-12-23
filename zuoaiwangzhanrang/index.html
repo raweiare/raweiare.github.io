@@ -1,0 +1,904 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>做ai网站_AI网站开发公司_企业智能网站建设方案</title>
+<meta name="description" content="做ai网站就选智语云图，专注AI网站开发、企业智能网站建设与AI营销落地，提供从策划设计到模型接入的一站式服务，助力品牌增长。">
+<meta name="keywords" content="做ai网站,AI网站开发,企业AI网站建设,智能网站搭建,AI官网定制">
+<meta name="author" content="智语云图">
+<meta property="og:title" content="做ai网站_AI网站开发公司_企业智能网站建设方案">
+<meta property="og:description" content="做ai网站就选智语云图，专注AI网站开发、企业智能网站建设与AI营销落地，提供从策划设计到模型接入的一站式服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.zhiyu-cloud.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "智语云图",
+  "url": "https://www.zhiyu-cloud.cn/",
+  "description": "智语云图是一家专注做AI网站的技术服务品牌，提供AI网站开发、企业AI网站建设与智能官网定制方案。",
+  "foundingDate": "2019-05-16",
+  "areaServed": "CN",
+  "sameAs": ["https://www.zhiyu-cloud.cn/ai-website"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-880-2196",
+    "contactType": "sales",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f5bea;
+  --brand-deep:#1d3fb0;
+  --brand-soft:#eaf0ff;
+  --accent:#12b39a;
+  --accent-soft:#e3f8f4;
+  --ink:#16203a;
+  --ink-2:#3d4a68;
+  --ink-3:#6b7a9b;
+  --line:#dfe6f5;
+  --bg:#f6f8fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,63,176,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;color:var(--brand-deep);
+}
+.main-nav ul{display:flex;gap:.2rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.header-cta{
+  padding:.5rem 1.05rem;border-radius:10px;font-size:.92rem;font-weight:700;
+  background:var(--brand);color:#fff;border:none;transition:transform .2s,background .2s;
+}
+.header-cta:hover{background:var(--brand-deep);transform:translateY(-2px)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(18,179,154,.18),transparent 60%),
+    radial-gradient(760px 420px at 6% 8%,rgba(47,91,234,.18),transparent 62%),
+    linear-gradient(180deg,#ffffff,#f2f6ff);
+  padding:4rem 0 3.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#0b7f6e;
+  font-size:.8rem;font-weight:700;letter-spacing:1px;
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,3.6vw,2.7rem);line-height:1.3;letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand)}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin-bottom:1.5rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-block;padding:.8rem 1.6rem;border-radius:12px;font-weight:700;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(47,91,234,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:1.2rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-deep)}
+.hero-stats span{font-size:.86rem;color:var(--ink-3)}
+.hero-visual{
+  border-radius:22px;overflow:hidden;border:1px solid var(--line);
+  background:#fff;box-shadow:var(--shadow);
+}
+.hero-visual img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-caption{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.85rem 1.1rem;border-top:1px solid var(--line);font-size:.86rem;color:var(--ink-3);
+}
+.hero-caption b{color:var(--ink);font-size:.9rem}
+
+/* sections */
+.section{padding:3.6rem 0}
+.section-head{max-width:60ch;margin-bottom:2.1rem}
+.section-head h2{
+  font-size:clamp(1.4rem,2.4vw,1.85rem);line-height:1.35;letter-spacing:.4px;margin-bottom:.7rem;
+}
+.section-head h2::after{
+  content:"";display:block;width:52px;height:4px;border-radius:99px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.75rem;
+}
+.section-head p{color:var(--ink-3);font-size:.98rem}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d4f7}
+.card h3{font-size:1.06rem;margin-bottom:.55rem;color:var(--ink)}
+.card p{font-size:.93rem;color:var(--ink-2)}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.15rem;font-weight:800;
+  margin-bottom:.9rem;
+}
+.icon-badge.alt{background:var(--accent-soft);color:#0b7f6e}
+
+/* filter + articles */
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin-bottom:1.6rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .85rem;flex:1 1 260px;max-width:360px;
+}
+.search-box input{border:none;outline:none;background:transparent;font-size:.94rem;width:100%;color:var(--ink)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.87rem;color:var(--ink-2);font-weight:600;
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.86rem;color:var(--ink-3);margin-bottom:1rem;min-height:1.4rem}
+.article-list{display:grid;gap:1.2rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;transition:box-shadow .25s,border-color .25s;
+}
+.article:hover{box-shadow:var(--shadow);border-color:#c6d4f7}
+.article-meta{font-size:.82rem;color:var(--ink-3);margin-bottom:.4rem;display:flex;gap:.7rem;flex-wrap:wrap}
+.article h3{font-size:1.12rem;margin-bottom:.5rem}
+.article p{font-size:.94rem;color:var(--ink-2)}
+.read-more{
+  display:inline-block;margin-top:.7rem;font-size:.88rem;font-weight:700;color:var(--brand-deep);
+  background:none;border:none;padding:0;
+}
+.read-more:hover{text-decoration:underline}
+.article-body{display:none;margin-top:.9rem;padding-top:.9rem;border-top:1px dashed var(--line);font-size:.93rem;color:var(--ink-2)}
+.article.open .article-body{display:block}
+.article-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--bg);
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;
+  font-size:.84rem;color:var(--ink-2);font-weight:600;transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:#ffeaf0;border-color:#ff7aa2;color:#c3114b}
+.act.fav{background:#fff6e3;border-color:#f2b749;color:#946100}
+
+/* process */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.3rem;
+  position:relative;transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.05rem;font-weight:800;color:var(--brand);
+  background:var(--brand-soft);border-radius:10px;padding:.25rem .6rem;display:inline-block;margin-bottom:.85rem;
+}
+.step h3{font-size:1rem;margin-bottom:.45rem}
+.step p{font-size:.9rem;color:var(--ink-2)}
+
+/* showcase */
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s;
+}
+.case:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.case img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.case-body{padding:1.2rem 1.3rem}
+.case-body h3{font-size:1.02rem;margin-bottom:.4rem}
+.case-body p{font-size:.9rem;color:var(--ink-2)}
+.case-tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:#0b7f6e;
+  background:var(--accent-soft);border-radius:999px;padding:.2rem .7rem;margin-bottom:.6rem;
+}
+
+/* faq */
+.faq-list{display:grid;gap:.9rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.3rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"+";color:var(--brand);font-size:1.25rem;line-height:1;transition:transform .25s}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{display:none;padding:0 1.3rem 1.15rem;font-size:.93rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* contact */
+.contact-panel{
+  background:linear-gradient(135deg,var(--brand),#1a35a0 60%,#0e7a8f);
+  color:#fff;border-radius:20px;padding:2.4rem;display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;
+}
+.contact-panel h2{color:#fff;margin-bottom:.7rem;font-size:clamp(1.35rem,2.3vw,1.75rem)}
+.contact-panel p{color:rgba(255,255,255,.86);font-size:.97rem}
+.contact-list{margin-top:1.2rem;display:grid;gap:.6rem;font-size:.95rem}
+.contact-list li{color:rgba(255,255,255,.92)}
+.contact-form{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:1.5rem}
+.contact-form label{display:block;font-size:.85rem;margin-bottom:.3rem;color:rgba(255,255,255,.9)}
+.contact-form input,.contact-form select{
+  width:100%;padding:.65rem .8rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.95);color:var(--ink);font-size:.92rem;margin-bottom:.9rem;
+}
+.contact-form .btn-primary{background:#fff;color:var(--brand-deep);width:100%}
+.contact-form .btn-primary:hover{background:#eaf0ff}
+.form-msg{font-size:.88rem;margin-top:.7rem;min-height:1.3rem;color:#d5ffe9}
+
+/* footer */
+.site-footer{background:#101a35;color:#b7c2de;padding:3rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer a{color:#b7c2de}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.footer-brand p{font-size:.9rem;margin:.8rem 0;max-width:38ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8494b8;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(47,91,234,.35);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;z-index:90;opacity:0;pointer-events:none;transition:all .3s;
+  box-shadow:0 10px 30px rgba(16,26,53,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .case-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-panel{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .header-cta{display:none}
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    box-shadow:0 12px 26px rgba(29,63,176,.1);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.65rem .7rem;font-size:.96rem}
+  .hero{padding:2.6rem 0}
+  .section{padding:2.6rem 0}
+  .grid-3,.grid-2,.grid-4,.case-grid,.steps{grid-template-columns:1fr}
+  .hero-stats{gap:1.4rem}
+  .contact-panel{padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="智语云图 首页">
+      <span class="logo-mark" aria-hidden="true">智</span>
+      做ai网站
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#capability">核心能力</a></li>
+        <li><a href="#solution">解决方案</a></li>
+        <li><a href="#insights">行业洞察</a></li>
+        <li><a href="#process">建设流程</a></li>
+        <li><a href="#cases">项目案例</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系咨询</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" data-toast="咨询顾问已收到您的意向，稍后与您联系">免费获取方案</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">AI 网站开发 · 企业智能官网建设</span>
+        <h1>做<span>AI网站</span>，让企业官网从展示窗口升级为增长引擎</h1>
+        <p>智语云图专注做AI网站与企业智能网站建设，从品牌策划、界面设计到模型接入与数据打通，提供一站式AI网站开发服务，帮助外贸、制造、教育、医疗与SaaS团队在搜索与对话场景中持续获客。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约方案沟通</a>
+          <a class="btn btn-ghost" href="#insights">查看行业洞察</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>420+</strong><span>交付AI网站项目</span></div>
+          <div><strong>68%</strong><span>平均自然流量提升</span></div>
+          <div><strong>7×24h</strong><span>模型与站点运维保障</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=70" alt="团队在办公室讨论做AI网站的产品原型与数据看板" loading="lazy" width="1000" height="688">
+        <figcaption class="hero-caption">
+          <b>智能官网工作台</b>
+          <span>内容 · 数据 · 模型统一管理</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="capability">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>做AI网站，我们关注的不是炫技而是生意结果</h2>
+        <p>一个真正好用的AI网站，需要同时解决内容增长、用户体验、数据资产与模型成本四件事。以下是我们做AI网站与AI网站开发时的四个核心着力点。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">搜</div>
+          <h3>搜索友好与结构化</h3>
+          <p>从语义化标签、结构化数据到站点性能优化，让企业AI网站建设天然适配搜索引擎，页面稳定收录，长尾关键词持续获得展现。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge alt" aria-hidden="true">智</div>
+          <h3>智能内容与问答</h3>
+          <p>把产品资料、案例与售后知识整理为可检索的知识库，为AI网站搭建智能问答入口，让访客在页面内直接获得准确答复。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">数</div>
+          <h3>数据可视化与留资</h3>
+          <p>接入分析工具与线索表单，AI营销型官网可直接查看访客来源、内容热度与转化路径，用数据决定下一轮内容投入。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge alt" aria-hidden="true">稳</div>
+          <h3>性能与稳定性保障</h3>
+          <p>静态化渲染、图片压缩与缓存策略共同作用，移动端首屏更快，偏远地区与弱网环境也能保持流畅访问体验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="solution">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>面向不同行业的AI官网定制方案</h2>
+        <p>做AI网站没有通用模板。我们依据行业属性与业务链路拆解需求，让智能官网建设真正服务于获客与服务效率。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="case-tag">外贸制造</span>
+          <h3>多语言AI产品站</h3>
+          <p>产品参数多渠道展示，询盘自动归类与多语种问答并行，帮助工厂型企业在海外买家的比价环节中被更快找到与信任。</p>
+        </article>
+        <article class="card">
+          <span class="case-tag">教育培训</span>
+          <h3>课程智能推荐站</h3>
+          <p>根据访客浏览行为匹配课程方向，学习路径问答与试听预约一体化，降低咨询响应压力，提高课程咨询转化率。</p>
+        </article>
+        <article class="card">
+          <span class="case-tag">医疗健康</span>
+          <h3>知识科普与预约站</h3>
+          <p>以信息分层与合规表述为前提，构建专家介绍、健康科普与预约入口，移动端阅读舒适，信息传达清晰易查。</p>
+        </article>
+        <article class="card">
+          <span class="case-tag">软件服务</span>
+          <h3>SaaS产品官网</h3>
+          <p>功能对比、定价说明与客户评价结构化呈现，在线演示预约与试用申请直达，缩短从认知到试用的决策周期。</p>
+        </article>
+        <article class="card">
+          <span class="case-tag">本地生活</span>
+          <h3>门店与预约站</h3>
+          <p>多门店信息与营业时间统一管理，结合内容营销与到店引导，让本地品牌在区域搜索中占据更多有效曝光位置。</p>
+        </article>
+        <article class="card">
+          <span class="case-tag">品牌零售</span>
+          <h3>品牌内容旗舰站</h3>
+          <p>视觉体系与内容栏目统一规划，新品故事、品牌活动与渠道信息形成完整叙事，配合站内搜索提升浏览深度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="insights">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>行业洞察与做AI网站实践解析</h2>
+        <p>以下内容来自我们做AI网站与企业AI网站建设的项目沉淀，可按主题筛选或搜索关键词快速定位。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label for="searchInput" class="sr-only" hidden>搜索文章</label>
+          <input id="searchInput" type="search" placeholder="搜索：SEO、模型、性能、转化……" aria-label="搜索文章">
+        </div>
+        <div class="tags" id="tagFilter" role="group" aria-label="文章标签筛选">
+          <button class="tag-btn active" data-tag="全部">全部</button>
+          <button class="tag-btn" data-tag="SEO">SEO</button>
+          <button class="tag-btn" data-tag="转化">转化</button>
+          <button class="tag-btn" data-tag="模型">模型</button>
+          <button class="tag-btn" data-tag="性能">性能</button>
+          <button class="tag-btn" data-tag="落地">落地</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite"></p>
+
+      <div class="article-list" id="articleList">
+
+        <article class="article" data-tags="SEO 落地" data-keywords="做ai网站 seo 收录 结构化 官网">
+          <div class="article-meta"><span>2026-11-18</span><span>SEO 与内容</span><span>约 5 分钟阅读</span></div>
+          <h3>做AI网站时，SEO 底层逻辑正在发生哪些变化</h3>
+          <p>当搜索结果的呈现方式更加依赖语义理解，AI网站建设的关键词布局就从“堆叠”转向“解释”。我们建议把产品能力拆成可被检索的问题与答案，再通过结构化数据与清晰的标题层级加以标注。</p>
+          <button class="read-more" type="button">展开阅读全文</button>
+          <div class="article-body">
+            <p>实践中我们通常先梳理三十到六十个用户真实提问，将其中高频问题写入页面正文与小标题，同时保持整站关键词密度在合理区间，避免为了排名牺牲可读性。对于做AI网站的项目，图片文件名与 alt 描述同样承担语义职责，我们会在每个内容模块中写明场景，而不是重复同一组词。</p>
+            <p>另一个容易被忽略的环节是站点速度。图片懒加载、字体精简与资源合并能够让移动端首屏更快呈现，这既改善体验，也有助于页面被完整评估。完成上线后，建议每周查看收录与展现数据，把表现最好的问答内容延展为独立栏目。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like-btn" type="button" data-count="126">👍 有用 <span class="num">126</span></button>
+            <button class="act fav-btn" type="button">⭐ 收藏</button>
+            <button class="act copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="转化 落地" data-keywords="ai网站 留资 询盘 转化 表单">
+          <div class="article-meta"><span>2026-11-03</span><span>转化与体验</span><span>约 6 分钟阅读</span></div>
+          <h3>企业AI网站建设如何让访客愿意留下联系方式</h3>
+          <p>留资率低往往不是表单设计的问题，而是访客在提出需求前没有获得足够信任。做AI网站的转化设计，应当把证明与引导放在同一屏内完成。</p>
+          <button class="read-more" type="button">展开阅读全文</button>
+          <div class="article-body">
+            <p>我们常见的做法是在关键内容段落之后嵌入场景化的轻量表单，表单字段控制在三项以内，同时给出响应时效与处理流程说明。配合真实项目数据、客户评价与交付周期信息，访客更容易判断合作成本。</p>
+            <p>智能问答同样可以承担留资职责：当访客连续追问价格或排期时，页面主动提供“由顾问一对一解答”的入口，比在页脚放一个沉默的邮箱更有效。上线后应持续追踪不同入口的转化差异，逐步收敛到两到三条主力路径。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like-btn" type="button" data-count="98">👍 有用 <span class="num">98</span></button>
+            <button class="act fav-btn" type="button">⭐ 收藏</button>
+            <button class="act copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="模型 性能" data-keywords="ai网站开发 模型接入 成本 调用">
+          <div class="article-meta"><span>2026-10-21</span><span>技术选型</span><span>约 7 分钟阅读</span></div>
+          <h3>AI网站开发中的模型接入：在能力与成本之间取平衡</h3>
+          <p>并非所有交互都需要大模型实时响应。我们的经验是把站内需求分级：固定答案走向量检索，开放式咨询走模型生成，二者结合可以在保持体验的同时控制调用成本。</p>
+          <button class="read-more" type="button">展开阅读全文</button>
+          <div class="article-body">
+            <p>具体而言，产品参数、售后政策与常见问题适合沉淀为结构化知识库，通过检索返回准确字段；需要多轮追问的场景再交由模型组织语言。为了控制成本，我们会设置答案缓存与超时降级，确保高峰时段页面响应依旧平稳。</p>
+            <p>在合规层面，模型输出应附带信息来源与免责说明，敏感行业还需增加人工复核入口。做AI网站的目的始终是效率与准确，而非把不确定性直接暴露给访客。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like-btn" type="button" data-count="154">👍 有用 <span class="num">154</span></button>
+            <button class="act fav-btn" type="button">⭐ 收藏</button>
+            <button class="act copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="性能 SEO" data-keywords="智能网站搭建 响应式 移动端 加载速度">
+          <div class="article-meta"><span>2026-10-09</span><span>性能优化</span><span>约 5 分钟阅读</span></div>
+          <h3>移动端优先：智能官网建设不能忽视的三个细节</h3>
+          <p>移动端流量占比持续走高，智能官网搭建必须以移动端视角设计排版。我们在做AI网站时，会用相对单位与弹性布局保证不同屏幕下的阅读节奏一致。</p>
+          <button class="read-more" type="button">展开阅读全文</button>
+          <div class="article-body">
+            <p>第一是断点管理。除了常见的 768px 与 1024px，还需检查大屏与折叠屏上的留白比例，避免内容被拉伸得过于松散。第二是触控目标，按钮与链接应保留足够的点击面积，减少误触。第三是图片策略，按容器宽高提供合适尺寸并启用懒加载。</p>
+            <p>这些细节看似基础，却直接决定访客是否愿意继续向下阅读。把移动端的完成度做好，往往比增加更多炫目动效更能提升整体转化。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like-btn" type="button" data-count="87">👍 有用 <span class="num">87</span></button>
+            <button class="act fav-btn" type="button">⭐ 收藏</button>
+            <button class="act copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-tags="落地 转化" data-keywords="做ai网站 上线 运维 内容更新 迭代">
+          <div class="article-meta"><span>2026-09-26</span><span>项目落地</span><span>约 6 分钟阅读</span></div>
+          <h3>网站上线不是终点：做AI网站的持续运营清单</h3>
+          <p>企业文化与产品信息会不断更新，一个AI网站需要配套的内容运营机制，才能长期保持搜索表现与用户信任。</p>
+          <button class="read-more" type="button">展开阅读全文</button>
+          <div class="article-body">
+            <p>我们建议按月安排三件事：检查死链与失效表单、补充两到三篇围绕用户真实提问的内容、复盘一次转化数据。对于设置智能问答的项目，还需定期审阅问题清单，把高频新问题补充进知识库。</p>
+            <p>当网站承担了获客职责，运营节奏的稳定比单次大改更有价值。持续的小幅优化能够在半年到一年内形成明显差距，这也是我们服务企业AI网站建设时最强调的部分。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like-btn" type="button" data-count="112">👍 有用 <span class="num">112</span></button>
+            <button class="act fav-btn" type="button">⭐ 收藏</button>
+            <button class="act copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+      </div>
+      <p id="emptyTip" hidden style="color:var(--ink-3);font-size:.94rem;padding:1.2rem 0">没有匹配的内容，试试更换关键词或选择其他标签。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>做AI网站的四步交付流程</h2>
+        <p>我们以清晰的节点管理项目，让企业在每个阶段都对进度与成果有明确预期。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求诊断</h3>
+          <p>梳理业务链路、关键词基础与竞品站位，明确站点目标与内容边界，输出可执行的页面规划。</p>
+        </div>
+        <div class="step">
+          <h3>结构与内容</h3>
+          <p>搭建信息架构与内链关系，完成核心文案与图片素材，确保语义清晰、层级合理、关键词自然。</p>
+        </div>
+        <div class="step">
+          <h3>设计开发</h3>
+          <p>响应式界面设计配合语义化编码，按需接入问答、筛选与数据分析能力，完成多端适配测试。</p>
+        </div>
+        <div class="step">
+          <h3>上线运营</h3>
+          <p>提交站点与地图，跟踪收录与转化数据，按季度优化内容结构与体验细节，持续积累增长。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>近期交付的AI网站项目</h2>
+        <p>覆盖制造、教育与健康等行业的智能网站搭建项目，均在移动端体验与内容结构上做了针对性优化。</p>
+      </div>
+      <div class="case-grid">
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=70" alt="工业制造企业AI网站产品页展示，工程师查看设备参数" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <h3>精密部件制造企业官网</h3>
+            <p>重建产品分类与参数体系，新增多语种询盘入口，上线三个月自然搜索展现提升明显，海外询盘归类效率提高。</p>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="教育机构AI网站上课程推荐与学习路径模块界面" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <h3>职业培训机构课程站</h3>
+            <p>围绕课程方向设计推荐逻辑与试听预约页面，移动端浏览层级更清晰，咨询前的信息获取更加充分。</p>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=70" alt="健康服务机构AI网站介绍页面与预约入口展示" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <h3>健康管理机构内容站</h3>
+            <p>以科普内容与专家信息为核心重构栏目，预约入口前置，全站遵循信息分层原则，阅读体验与合规表达兼顾。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于做AI网站的常见问题</h2>
+        <p>整理了企业在咨询AI网站开发时最常提出的疑问，点击即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">做一个AI网站大概需要多长时间？</button>
+          <div class="faq-a">常规企业展示型与营销型AI网站，从需求诊断到上线通常需要四到八周。若涉及多语言版本、复杂数据可视化或系统对接，周期会相应延长，我们会在启动前给出明确的节点安排。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">AI网站和普通官网的核心区别是什么？</button>
+          <div class="faq-a">普通官网以信息展示为主，而AI网站强调内容可检索、可理解与可交互。它会把知识库、智能问答、推荐逻辑与数据分析纳入同一套体系，让访客更快找到答案，也让企业更清楚哪些内容在带来线索。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">做AI网站之后还需要自己维护吗？</button>
+          <div class="faq-a">需要轻量维护，但门槛不高。日常主要是补充内容与查看数据，我们会在交付时提供操作说明与内容规范，并提供季度巡检服务，帮助团队持续优化关键词覆盖与页面体验。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网站上线后如何评估效果？</button>
+          <div class="faq-a">我们会从四个维度共同评估：搜索收录与展现、页面停留与浏览深度、咨询留资数量、以及问答场景的使用情况。基于这些数据，每个季度给出一次优化建议，让投入产出保持透明。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact-panel">
+        <div>
+          <h2>开始你的AI网站建设咨询</h2>
+          <p>告诉我们所在行业与当前官网的痛点，我们会结合做AI网站的经验，提供一份包含栏目结构与关键词方向的初步建议。</p>
+          <ul class="contact-list">
+            <li>咨询热线：400-880-2196（工作日 9:00–18:00）</li>
+            <li>方案邮箱：plan@zhiyu-cloud.cn</li>
+            <li>服务范围：全国远程协作，支持到场交流</li>
+            <li>办公地址：杭州市滨江区江南大道 5588 号云图中心 12 层</li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <label for="fname">称呼</label>
+          <input id="fname" name="name" type="text" placeholder="请输入您的称呼" required>
+          <label for="fcompany">企业名称</label>
+          <input id="fcompany" name="company" type="text" placeholder="请输入企业名称">
+          <label for="fneed">需求方向</label>
+          <select id="fneed" name="need">
+            <option>AI网站开发（全新建设）</option>
+            <option>现有官网改版升级</option>
+            <option>企业AI网站建设方案咨询</option>
+            <option>智能官网搭建与运营支持</option>
+          </select>
+          <button class="btn btn-primary" type="submit">提交需求</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" style="color:#fff">
+          <span class="logo-mark" aria-hidden="true">智</span>
+          做ai网站
+        </a>
+        <p>智语云图专注做AI网站与智能网站搭建，以AI网站开发技术结合内容运营，为企业提供可信、可持续的数字化官网。</p>
+      </div>
+      <div>
+        <h3>解决方案</h3>
+        <ul>
+          <li><a href="#solution">企业AI网站建设</a></li>
+          <li><a href="#solution">外贸多语言官网</a></li>
+          <li><a href="#solution">SaaS产品官网</a></li>
+          <li><a href="#solution">品牌内容旗舰站</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#capability">核心能力</a></li>
+          <li><a href="#insights">行业洞察</a></li>
+          <li><a href="#process">建设流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="tel:4008802196">400-880-2196</a></li>
+          <li><a href="mailto:plan@zhiyu-cloud.cn">plan@zhiyu-cloud.cn</a></li>
+          <li>杭州 · 滨江区江南大道 5588 号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 智语云图 · AI网站开发与智能官网建设服务商</span>
+      <span>关键词：做AI网站 / AI网站开发 / 企业AI网站建设</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 头部按钮提示 */
+  document.querySelectorAll('[data-toast]').forEach(function(btn){
+    btn.addEventListener('click', function(){ showToast(btn.getAttribute('data-toast')); });
+  });
+
+  /* 文章展开 / 收起 */
+  var articles = Array.prototype.slice.call(document.querySelectorAll('.article'));
+  document.querySelectorAll('.read-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var art = btn.closest('.article');
+      var open = art.classList.toggle('open');
+      btn.textContent = open ? '收起全文' : '展开阅读全文';
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var filterHint = document.getElementById('filterHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(art){
+      var tags = (art.dataset.tags || '').split(/\s+/);
+      var hay = ((art.dataset.keywords || '') + ' ' + art.textContent).toLowerCase();
+      var tagOk = currentTag === '全部' || tags.indexOf(currentTag) > -1;
+      var kwOk = kw === '' || hay.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      art.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+    filterHint.textContent = '当前显示 ' + visible + ' 篇内容' + (currentTag !== '全部' ? ' · 标签：' + currentTag : '') + (kw ? ' · 搜索：' + searchInput.value.trim() : '');
+  }
+
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagButtons.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+  var debounceTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(applyFilter, 180);
+  });
+  applyFilter();
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      num.textContent = liked ? base + 1 : base;
+      btn.childNodes[0].nodeValue = liked ? '❤️ 已觉得有用 ' : '👍 有用 ';
+      showToast(liked ? '感谢反馈，已记录您的认可' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.classList.toggle('fav');
+      btn.textContent = fav ? '⭐ 已收藏' : '⭐ 收藏';
+      showToast(fav ? '已加入收藏，可在个人列表查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var art = btn.closest('.article');
+      var title = art.querySelector('h3').textContent;
+      var link = location.origin + location.pathname + '#insights';
+      var text = title + ' ' + link;
+      var done = function(){ showToast('链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(done);
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(ta); done();
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 表单反馈 */
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fname');
+    if(!name.value.trim()){
+      formMsg.style.color = '#ffe1e6';
+      formMsg.textContent = '请先填写您的称呼，方便顾问联系您。';
+      name.focus();
+      return;
+    }
+    formMsg.style.color = '#d5ffe9';
+    formMsg.textContent = '需求已提交，顾问将在一个工作日内与您联系，感谢关注做AI网站服务。';
+    showToast('需求提交成功');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
