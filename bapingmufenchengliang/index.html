@@ -1,0 +1,919 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一起看_一起看剧一起看片_一起看直播一起看综艺</title>
+<meta name="description" content="一起看是什么？本页介绍一起看场景下的同步观影、连线追剧、一起看直播与一起看综艺玩法，涵盖房间创建、画质同步、社交互动与设备适配，帮你了解一起看如何拉近彼此距离。">
+<meta name="keywords" content="一起看,一起看剧,一起看片,一起看直播,一起看综艺">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.yiqikan.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="一起看_一起看剧一起看片_一起看直播一起看综艺">
+<meta property="og:description" content="一起看场景下的同步观影、连线追剧、一起看直播与一起看综艺玩法，涵盖房间创建、画质同步、社交互动与设备适配。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#3b62f6;
+  --brand-2:#7b5cff;
+  --brand-3:#12c2a0;
+  --ink:#151a2d;
+  --ink-2:#3a4258;
+  --muted:#6b7492;
+  --line:#e3e7f3;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(30,42,90,.08);
+  --shadow-lg:0 22px 60px rgba(30,42,90,.16);
+  --radius:18px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6rem + .45vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+h1{font-size:clamp(1.75rem,1.2rem + 2.4vw,3rem);}
+h2{font-size:clamp(1.35rem,1rem + 1.4vw,2.1rem);}
+h3{font-size:clamp(1.08rem,.95rem + .5vw,1.3rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul{padding-left:1.1em;margin:0 0 1em;color:var(--ink-2);}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.3rem;font-weight:800;letter-spacing:.5px;
+  color:var(--ink);flex:0 0 auto;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;box-shadow:0 6px 16px rgba(59,98,246,.35);
+}
+.logo-mark::after{
+  content:"";width:0;height:0;border-style:solid;
+  border-width:7px 0 7px 11px;border-color:transparent transparent transparent #fff;
+  margin-left:3px;
+}
+.nav{display:flex;align-items:center;gap:.15rem;margin-left:auto;flex-wrap:wrap;}
+.nav a{
+  padding:.5rem .78rem;border-radius:10px;font-size:.94rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s,transform .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eaf0ff;color:var(--brand);outline:none;transform:translateY(-1px);}
+.nav a.is-active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;}
+.header-actions{display:flex;align-items:center;gap:.5rem;margin-left:.6rem;}
+.search-box{position:relative;}
+.search-box input{
+  width:clamp(120px,16vw,210px);
+  padding:.55rem .9rem .55rem 2.1rem;
+  border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.9rem;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(59,98,246,.16);}
+.search-box::before{
+  content:"";position:absolute;left:.75rem;top:50%;translate:0 -50%;
+  width:12px;height:12px;border:2px solid var(--muted);border-radius:50%;pointer-events:none;
+}
+.search-box::after{
+  content:"";position:absolute;left:1.42rem;top:calc(50% + 4px);
+  width:6px;height:2px;background:var(--muted);transform:rotate(45deg);border-radius:2px;pointer-events:none;
+}
+.burger{
+  display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;position:relative;flex:0 0 auto;
+}
+.burger span{
+  position:absolute;left:50%;translate:-50% 0;width:18px;height:2px;background:var(--ink);border-radius:2px;
+  transition:transform .25s,opacity .2s;
+}
+.burger span:nth-child(1){top:14px;}
+.burger span:nth-child(2){top:20px;}
+.burger span:nth-child(3){top:26px;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:rotate(45deg);top:20px;}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:rotate(-45deg);top:20px;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;padding:clamp(2.2rem,5vw,4.4rem) 0 clamp(2rem,4vw,3.4rem);
+  background:
+    radial-gradient(1200px 520px at 12% -10%,rgba(59,98,246,.18),transparent 60%),
+    radial-gradient(900px 460px at 92% 0%,rgba(123,92,255,.16),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  color:var(--brand);background:#e9efff;border:1px solid #d3ddff;margin-bottom:1rem;
+}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--brand-3);box-shadow:0 0 0 3px rgba(18,194,160,.2);animation:pulse 2s infinite;}
+@keyframes pulse{50%{opacity:.4;}}
+.hero h1 span{background:linear-gradient(120deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.hero-lead{font-size:clamp(1rem,.92rem + .3vw,1.12rem);max-width:46ch;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.4rem 0 1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;font:inherit;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s,border-color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 12px 26px rgba(59,98,246,.3);}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 16px 34px rgba(59,98,246,.4);outline:none;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);outline:none;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;max-width:520px;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem;box-shadow:var(--shadow);}
+.stat b{display:block;font-size:1.28rem;color:var(--brand);letter-spacing:.4px;}
+.stat small{color:var(--muted);font-size:.8rem;}
+
+.hero-visual{position:relative;}
+.screen-card{
+  background:var(--card);border-radius:26px;border:1px solid var(--line);
+  box-shadow:var(--shadow-lg);padding:.7rem;overflow:hidden;
+}
+.screen-card img{border-radius:18px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.screen-meta{display:flex;align-items:center;gap:.6rem;padding:.75rem .5rem .35rem;}
+.avatars{display:flex;}
+.avatars img{
+  width:30px;height:30px;border-radius:50%;border:2px solid #fff;object-fit:cover;
+  margin-left:-9px;background:#dbe3ff;
+}
+.avatars img:first-child{margin-left:0;}
+.screen-meta p{margin:0;font-size:.84rem;color:var(--muted);}
+.screen-meta strong{color:var(--ink);font-size:.9rem;}
+.float-chip{
+  position:absolute;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.5rem .8rem;
+  box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--ink-2);display:flex;align-items:center;gap:.4rem;
+  animation:float 5s ease-in-out infinite;
+}
+.chip-a{top:8%;right:-6px;}
+.chip-b{bottom:12%;left:-10px;animation-delay:1.4s;}
+@keyframes float{50%{transform:translateY(-8px);}}
+.dot-live{width:8px;height:8px;border-radius:50%;background:#ef4d5a;box-shadow:0 0 0 3px rgba(239,77,90,.18);}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:760px;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+.section-head .eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:800;letter-spacing:1.6px;color:var(--brand);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{position:relative;padding-bottom:.5rem;}
+.section-head h2::after{
+  content:"";position:absolute;left:0;bottom:0;width:64px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--brand),var(--brand-3));
+}
+.alt{background:linear-gradient(180deg,#ffffff,#f2f5ff 55%,#ffffff);}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2.2vw,1.6rem);}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,2.4vw,1.8rem);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c9d5ff;}
+.card h3{margin-bottom:.5rem;}
+.card p:last-child{margin-bottom:0;}
+.icon{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:.9rem;
+  background:linear-gradient(135deg,#e9efff,#f2ecff);color:var(--brand);font-weight:800;font-size:1.05rem;
+}
+.icon.teal{background:linear-gradient(135deg,#dcfaf3,#e6f3ff);color:#0e9c81;}
+.icon.violet{background:linear-gradient(135deg,#f0e9ff,#e6edff);color:var(--brand-2);}
+
+/* Filter chips */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;}
+.chip-btn{
+  cursor:pointer;font:inherit;font-weight:700;font-size:.88rem;padding:.45rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);transition:all .2s;
+}
+.chip-btn:hover,.chip-btn:focus-visible{border-color:var(--brand);color:var(--brand);outline:none;}
+.chip-btn[aria-pressed="true"]{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(59,98,246,.28);}
+.empty-tip{display:none;padding:1rem;border-radius:14px;background:#fff6e9;border:1px solid #ffe0b8;color:#8a5a12;font-weight:600;}
+
+/* Story cards */
+.story-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2.2vw,1.6rem);}
+.story{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;
+}
+.story:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);}
+.story img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.story:hover img{transform:scale(1.05);}
+.story-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.tag{
+  align-self:flex-start;font-size:.75rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;
+  background:#eaf0ff;color:var(--brand);letter-spacing:.3px;
+}
+.story h3{font-size:1.06rem;margin:0;}
+.story p{font-size:.92rem;margin:0;color:var(--muted);}
+.story-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.5rem;}
+.act{
+  cursor:pointer;font:inherit;font-size:.85rem;font-weight:700;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.36rem .8rem;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .2s;
+}
+.act:hover,.act:focus-visible{border-color:var(--brand);color:var(--brand);outline:none;}
+.act[aria-pressed="true"].like{background:#ffeef0;border-color:#ffc2ca;color:#d92b3d;}
+.act[aria-pressed="true"].fav{background:#e9fbf6;border-color:#b6efe0;color:#0e9c81;}
+.act[aria-pressed="true"].love{background:#f2eeff;border-color:#d8ccff;color:#6a49e0;}
+
+/* Table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+table{width:100%;border-collapse:collapse;min-width:640px;}
+caption{text-align:left;padding:1rem 1.2rem .2rem;font-weight:700;color:var(--muted);font-size:.86rem;}
+th,td{padding:.85rem 1.1rem;text-align:left;border-bottom:1px solid var(--line);font-size:.93rem;}
+thead th{background:#f4f7ff;color:var(--ink);font-weight:800;font-size:.88rem;}
+tbody tr:last-child td{border-bottom:none;}
+tbody tr:hover{background:#fafbff;}
+td strong{color:var(--brand);}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.1rem;box-shadow:var(--shadow);
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#c9d5ff;box-shadow:var(--shadow-lg);}
+summary{
+  cursor:pointer;list-style:none;padding:1rem 0;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;gap:.7rem;
+}
+summary::-webkit-details-marker{display:none;}
+summary::before{
+  content:"+";flex:0 0 auto;width:24px;height:24px;border-radius:8px;display:grid;place-items:center;
+  background:#eaf0ff;color:var(--brand);font-weight:800;font-size:.95rem;line-height:1;transition:transform .25s,background .2s;
+}
+details[open] summary::before{content:"−";background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;}
+details p{padding:0 0 1rem 2.6rem;font-size:.94rem;margin:0;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#26408f,#4b2fb0 55%,#1c8f7d);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);position:relative;overflow:hidden;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%);
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:rgba(255,255,255,.86);max-width:60ch;}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff;}
+.cta-band .btn-ghost:hover,.cta-band .btn-ghost:focus-visible{background:#fff;color:#26408f;border-color:#fff;}
+.cta-band .btn-primary{background:#fff;color:#2c3bd1;box-shadow:0 12px 26px rgba(0,0,0,.22);}
+
+/* Footer */
+.site-footer{background:#131a2e;color:#c6cde3;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#c6cde3;font-size:.92rem;display:inline-block;padding:.2rem 0;transition:color .2s;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#8fb0ff;outline:none;}
+.footer-links{display:grid;gap:.15rem;}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;font-size:.85rem;color:#8e97b5;
+}
+
+/* Toast + Back to top */
+.toast{
+  position:fixed;left:50%;bottom:32px;translate:-50% 20px;opacity:0;pointer-events:none;
+  background:#131a2e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 14px 34px rgba(0,0,0,.28);transition:opacity .25s,translate .25s;z-index:90;
+}
+.toast.show{opacity:1;translate:-50% 0;}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:14px;border:none;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 12px 28px rgba(59,98,246,.4);opacity:0;translate:0 12px;pointer-events:none;transition:all .25s;z-index:70;
+}
+.to-top.show{opacity:1;translate:0 0;pointer-events:auto;}
+.to-top:focus-visible{outline:3px solid #fff;outline-offset:2px;}
+
+/* Reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3,.story-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .chip-a{right:6px;}
+  .chip-b{left:6px;}
+}
+@media (max-width:768px){
+  .burger{display:block;margin-left:auto;}
+  .header-actions{margin-left:0;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:.2rem;padding:.6rem 4vw 1rem;
+    box-shadow:0 18px 34px rgba(30,42,90,.12);
+    display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .8rem;}
+  .hero-stats{grid-template-columns:1fr 1fr;max-width:none;}
+  .grid-2{grid-template-columns:1fr;}
+  .search-box input{width:clamp(110px,34vw,180px);}
+}
+@media (max-width:600px){
+  .grid-3,.story-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .search-box{display:none;}
+  section{padding:2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.yiqikan.example/#website",
+      "url":"https://www.yiqikan.example/",
+      "name":"一起看",
+      "description":"一起看同步观影、连线追剧与直播互动玩法的中文品牌站点。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.yiqikan.example/#organization"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.yiqikan.example/#organization",
+      "name":"一起看",
+      "url":"https://www.yiqikan.example/",
+      "logo":"https://www.yiqikan.example/logo.png",
+      "foundingDate":"2019",
+      "description":"一起看专注于多人同步看片的房间体验，覆盖一起看剧、一起看片、一起看直播与一起看综艺等场景。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"一起看需要所有人下载同一个应用吗？","acceptedAnswer":{"@type":"Answer","text":"一起看支持网页端与客户端并行，房间成员可以通过浏览器直接进入，无需统一安装同一款应用。"}},
+        {"@type":"Question","name":"一起看的延迟一般有多少？","acceptedAnswer":{"@type":"Answer","text":"在常规宽带网络下，一起看房间的同步延迟通常控制在 300 毫秒以内，弱网时会自动降低同步精度以保持画面流畅。"}},
+        {"@type":"Question","name":"一起看能一边看一边聊天吗？","acceptedAnswer":{"@type":"Answer","text":"可以。房间内置弹幕、文字聊天与语音连麦，观看过程中可随时发送评论，并支持在关键时刻置顶重要弹幕。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="一起看 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      一起看
+    </a>
+
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="primary-nav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="primary-nav" aria-label="主导航">
+      <a href="#features" class="is-active">玩法特色</a>
+      <a href="#scenes">使用场景</a>
+      <a href="#stories">房间故事</a>
+      <a href="#compare">能力对比</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入一起看</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="search-box">
+        <label class="sr-only" for="searchInput">搜索一起看场景</label>
+        <input id="searchInput" type="search" placeholder="搜索剧情、直播…" autocomplete="off">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal in">
+        <span class="badge"><i></i>一起看 · 同步房间</span>
+        <h1>把屏幕分成两半，<span>一起看</span>的每一帧都不落空</h1>
+        <p class="hero-lead">相隔千里的两个人，常常因为“你先看还是我先看”而错过同一段笑点。一起看把播放进度、弹幕节奏和情绪反应放在同一条时间线上，让一起看剧、一起看片、一起看直播都变成可以同时发生的体验。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#join">创建一起看房间</a>
+          <a class="btn btn-ghost" href="#features">了解一起看玩法</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1280万</b><small>累计一起看房间</small></div>
+          <div class="stat"><b>320ms</b><small>惯例同步延迟</small></div>
+          <div class="stat"><b>4.8分</b><small>一起看体验评分</small></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal in">
+        <div class="screen-card">
+          <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=1000&q=70" alt="两位朋友在客厅沙发上一边看屏幕一边聊天，体验一起看场景" loading="lazy">
+          <div class="screen-meta">
+            <div class="avatars">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=60" alt="一起看房间成员阿浅的头像" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=60" alt="一起看房间成员老周的头像" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=60" alt="一起看房间成员小满的头像" loading="lazy">
+            </div>
+            <p><strong>周末追剧房</strong><br>3 人正在一起看 · 第 12 集</p>
+          </div>
+        </div>
+        <div class="float-chip chip-a"><span class="dot-live"></span>一起看直播中</div>
+        <div class="float-chip chip-b">进度差 0.2s</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Core Experience</span>
+        <h2>一起看的四件小事，决定整晚的观感</h2>
+        <p>真正的同步不是把进度条对齐那么简单。一起看把画质稳定、音轨同步、节奏控制与互动反馈放在同一个房间里，让看片这件事重新变成社交行为。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="icon">同</div>
+          <h3>帧级进度同步</h3>
+          <p>一起看以主控端为时间基准，每 1.5 秒广播一次播放心跳。成员端出现偏移时自动微调，切换清晰度、快进或暂停都同步生效，避免有人还在讨论上一幕，有人已经在看结局。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon teal">声</div>
+          <h3>音画一致的双轨</h3>
+          <p>一起看支持原声、字幕轨与解说轨的分别选择。房间内每个人的字幕语言可以不同，但时间轴完全一致，外语片、纪录片和一起看综艺的回放都能保持对得上的观感。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon violet">聊</div>
+          <h3>会跟节奏的互动</h3>
+          <p>弹幕、快捷表情和语音连麦都绑定时间戳。一起看会把你发出的反应钉在那一帧上，回放时重新出现，让一起看直播时的呐喊和一起看剧时的吐槽都留在原处。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon">稳</div>
+          <h3>弱网也能撑住</h3>
+          <p>一起看的自适应策略会优先保证画面不卡顿。网络波动时先降分辨率再降码率，必要时把同步精度从 200 毫秒放宽到 1 秒，尽量不让一个人掉队、不让其余人干等。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon teal">约</div>
+          <h3>预约与开场提醒</h3>
+          <p>一起看房间可以设定开场时间，成员在预约后会在开播前 10 分钟收到提醒。一起看综艺首播、赛事直播这类有明确时间点的内容，最怕的就是有人迟到。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon violet">护</div>
+          <h3>访客与隐私控制</h3>
+          <p>一起看房间分为公开、凭链接进入和邀请码三种状态，房主可随时关闭弹幕、静音个别成员或结束房间。未成年人房间默认关闭外链分享，避免陌生人随意进入。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Scenes</span>
+        <h2>一起看适合什么场景</h2>
+        <p>从周中的远程陪伴到周末的多人聚会，一起看的使用场景并不集中。下面四种是最常见、也最能体现一起看价值的情形。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card reveal">
+          <h3>异地情侣的一起看剧时间</h3>
+          <p>异地关系最难的是把生活切成两半。晚上十点，两个人各自躺在床上，一起看打开同一个房间，进度条由一人主控，另一人随时暂停去倒水。一起看剧时的沉默、突然的笑声和那句“你看到没”，都比单独刷集数更接近真实的陪伴。一起看还允许房间在结束后保留进度，第二天继续从同一处开始。</p>
+        </article>
+        <article class="card reveal">
+          <h3>朋友聚散时的远程一起看片</h3>
+          <p>毕业后各奔东西的同学，往往靠一部老片维持联络。一起看片房间支持最多 12 人同时在线，画面上会出现每个人的头像光点，谁在打字、谁在笑都有提示。遇到经典台词时，文字弹幕会像弹幕雨一样落下来，一起看片的过程因此多了一层集体记忆。</p>
+        </article>
+        <article class="card reveal">
+          <h3>赛事与晚会的一起看直播</h3>
+          <p>一起看直播不能只靠回放。房间会把网络直播流延迟控制在可接受的范围，并在关键节点提供一起看直播特有的“同步欢呼”按钮。进球、抽奖、辩论高光时刻，所有人几乎同时看到画面，弹幕集中爆发的密度远高于普通直播间，一起看直播的临场感由此成立。</p>
+        </article>
+        <article class="card reveal">
+          <h3>周末家庭的一起看综艺</h3>
+          <p>父母和孩子坐在同一张沙发上，频道选择却常常谈不拢。一起看综艺房间可以把节目分段标记，快进到想看的部分时，其他成员的画面也一起跳转。中间被打断去接个电话也不影响，一起看会记住暂停位置，回来后所有人从同一秒继续。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" class="alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Rooms &amp; Stories</span>
+        <h2>正在发生的一起看房间</h2>
+        <p>下面这些房间由真实的播放场景归纳而来，你可以按内容类型筛选，看看一起看在不同片种里的具体用法。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按内容类型筛选一起看房间">
+        <button class="chip-btn" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip-btn" type="button" data-filter="drama" aria-pressed="false">一起看剧</button>
+        <button class="chip-btn" type="button" data-filter="film" aria-pressed="false">一起看片</button>
+        <button class="chip-btn" type="button" data-filter="live" aria-pressed="false">一起看直播</button>
+        <button class="chip-btn" type="button" data-filter="variety" aria-pressed="false">一起看综艺</button>
+      </div>
+
+      <div class="story-grid" id="storyGrid">
+
+        <article class="story" data-type="drama">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="夜晚的客厅里，两个人并排看剧的一起看剧房间场景" loading="lazy">
+          <div class="story-body">
+            <span class="tag">一起看剧</span>
+            <h3>《长夜有灯》第 9 集复盘房</h3>
+            <p>六个人在中段集体暂停了三次，专讨论主角那封没寄出的信。一起看剧的魅力在于，讨论可以真的发生在剧情停下来的时候。</p>
+            <div class="story-actions">
+              <button class="act like" type="button" aria-pressed="false" data-like>赞 <span class="n">268</span></button>
+              <button class="act fav" type="button" aria-pressed="false" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-type="film">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="电影院里银幕亮起，观众聚精会神观看的一部电影，对应一起看片房间" loading="lazy">
+          <div class="story-body">
+            <span class="tag">一起看片</span>
+            <h3>午夜译制片专场</h3>
+            <p>经典译制片的配音轨与字幕轨分开选择，有人听原声有人看字幕，一起看片的时间轴却完全对齐，散场后还能把高光片段存进房间回放。</p>
+            <div class="story-actions">
+              <button class="act like" type="button" aria-pressed="false" data-like>赞 <span class="n">193</span></button>
+              <button class="act fav" type="button" aria-pressed="false" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-type="live">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=70" alt="体育馆内正在进行的足球赛事，观众通过一起看直播同步观赛" loading="lazy">
+          <div class="story-body">
+            <span class="tag">一起看直播</span>
+            <h3>联赛收官夜同步观赛</h3>
+            <p>十一个人的房间，进球瞬间弹幕密度达到峰值。一起看直播的同步欢呼按钮会在关键节点全部点亮，让远程观众的情绪也被同一秒接住。</p>
+            <div class="story-actions">
+              <button class="act like" type="button" aria-pressed="false" data-like>赞 <span class="n">412</span></button>
+              <button class="act fav" type="button" aria-pressed="false" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-type="variety">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="朋友围坐客厅观看综艺节目，属于一起看综艺的房间日常" loading="lazy">
+          <div class="story-body">
+            <span class="tag">一起看综艺</span>
+            <h3>家庭沙发上的周五档</h3>
+            <p>父母和孩子共用一间一起看综艺房间，分段标记让快进成为共识。笑点出现时，房间里会同时响起三种不同的反应表情。</p>
+            <div class="story-actions">
+              <button class="act like" type="button" aria-pressed="false" data-like>赞 <span class="n">157</span></button>
+              <button class="act fav" type="button" aria-pressed="false" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-type="drama">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="两个人用笔记本电脑连线追剧，一起看剧的远程房间示意" loading="lazy">
+          <div class="story-body">
+            <span class="tag">一起看剧</span>
+            <h3>跨时区连麦追剧房</h3>
+            <p>一个在东京，一个在里斯本，时差七小时也能靠一起看剧的预约功能凑上同一天晚上。主控方暂停时，另一端的画面立刻停在同一帧。</p>
+            <div class="story-actions">
+              <button class="act like" type="button" aria-pressed="false" data-like>赞 <span class="n">231</span></button>
+              <button class="act fav" type="button" aria-pressed="false" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-type="film">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="影迷在灯光昏暗的房间里观看纪录片，体现一起看片场景" loading="lazy">
+          <div class="story-body">
+            <span class="tag">一起看片</span>
+            <h3>纪录片伴看与讲解</h3>
+            <p>解说音轨只对房主开放，其他成员听原声。一起看片把讲解与观看拆成两条线，既不影响沉浸，也能在关键镜头补充背景信息。</p>
+            <div class="story-actions">
+              <button class="act like" type="button" aria-pressed="false" data-like>赞 <span class="n">146</span></button>
+              <button class="act fav" type="button" aria-pressed="false" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" role="status">这个分类暂时没有一起看房间，换一个类型试试。</p>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Capabilities</span>
+        <h2>一起看房间能力一览</h2>
+        <p>不同片种对同步与互动的要求并不相同。下表把一起看在四类场景下的关键能力参数整理在一起，方便你判断哪种房间更适合当下的聚会。</p>
+      </div>
+
+      <div class="table-wrap reveal">
+        <table>
+          <caption>一起看在不同内容类型下的能力参数</caption>
+          <thead>
+            <tr>
+              <th scope="col">内容类型</th>
+              <th scope="col">建议房间人数</th>
+              <th scope="col">同步精度</th>
+              <th scope="col">推荐互动方式</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>一起看剧</strong></td>
+              <td>2～6 人</td>
+              <td>200 毫秒</td>
+              <td>文字弹幕 + 语音连麦</td>
+            </tr>
+            <tr>
+              <td><strong>一起看片</strong></td>
+              <td>2～8 人</td>
+              <td>250 毫秒</td>
+              <td>时间戳书签 + 分段评论</td>
+            </tr>
+            <tr>
+              <td><strong>一起看直播</strong></td>
+              <td>4～12 人</td>
+              <td>300 毫秒</td>
+              <td>同步欢呼 + 快捷表情</td>
+            </tr>
+            <tr>
+              <td><strong>一起看综艺</strong></td>
+              <td>3～10 人</td>
+              <td>250 毫秒</td>
+              <td>分段标记 + 快进共识</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-2" style="margin-top:1.6rem">
+        <article class="card reveal">
+          <h3>一起看怎么保证不卡</h3>
+          <p>一起看把视频分片缓存与进度同步拆开处理。缓存负责让每个人有足够的缓冲，同步只调整播放时刻，不重新拉流。这样即使某个成员的网络短暂抖动，房间也不会被拖慢，其余人继续按原速观看。</p>
+        </article>
+        <article class="card reveal">
+          <h3>一起看的历史与口碑</h3>
+          <p>一起看自 2019 年开始打磨房间体验，早期只有文字同步，后来加入语音、连麦与回放书签。截至 2026 年，一起看累计服务超过 1280 万个房间，在社交观影类产品中长期保持 4.8 分以上的用户评价。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于一起看的常见问题</h2>
+        <p>第一次使用一起看的人，最常问的是设备、延迟和网络三件事。这几个问题下面给出了直接的回答。</p>
+      </div>
+
+      <div class="faq reveal">
+        <details open>
+          <summary>一起看需要所有人下载同一个应用吗？</summary>
+          <p>不需要。一起看提供网页端与客户端两种入口，房间链接可以直接在浏览器里打开。成员只要用同一个房间号进入，就能看到一致的画面进度，不必统一设备或系统。</p>
+        </details>
+        <details>
+          <summary>一起看的延迟一般有多少？</summary>
+          <p>在常规宽带环境下，一起看房间的同步延迟通常在 200～300 毫秒之间。当有人网络不稳定时，系统会先降低同步精度以保住画面流畅，恢复后再自动收紧到正常水平。</p>
+        </details>
+        <details>
+          <summary>一起看能一边看一边聊天吗？</summary>
+          <p>可以。一起看房间内置弹幕、文字聊天与语音连麦三种互动方式，并且都绑定到播放时间戳上。回看房间记录时，当时的评论会出现在对应的画面位置。</p>
+        </details>
+        <details>
+          <summary>一起看房间最多可以进多少人？</summary>
+          <p>一起看按内容类型区分人数上限。一起看剧与一起看片建议 2～8 人，一起看直播与一起看综艺可扩展到 12 人。超过上限时房间会提示房主开启等候室。</p>
+        </details>
+        <details>
+          <summary>手机和电脑能同时在一个一起看房间里吗？</summary>
+          <p>可以。一起看会为不同屏幕尺寸自动调整弹幕密度与字幕字号，手机端默认收起侧栏，把画面比例放在第一优先。画面进度在设备之间保持同步。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <h2>今晚，找个人一起看</h2>
+        <p>把剧集链接、直播地址或片单带进来，一起看会替你处理进度同步、弹幕节奏和断线重连。剩下的，就是你们之间那段可以同时发生的对话。</p>
+        <div class="hero-cta" style="margin-bottom:0">
+          <a class="btn btn-primary" href="#top">立即创建一起看房间</a>
+          <a class="btn btn-ghost" href="#stories">看看别人怎么用</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>一起看</h4>
+        <p style="color:#a9b2cd">一起看是一个专注多人同步观影的房间工具，覆盖一起看剧、一起看片、一起看直播与一起看综艺四类常见场景，把时间、画面与情绪对齐在同一处。</p>
+      </div>
+      <div>
+        <h4>场景导航</h4>
+        <div class="footer-links">
+          <a href="#features">一起看玩法特色</a>
+          <a href="#scenes">一起看使用场景</a>
+          <a href="#stories">一起看房间故事</a>
+          <a href="#compare">一起看能力参数</a>
+        </div>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <div class="footer-links">
+          <a href="#stories">一起看剧</a>
+          <a href="#stories">一起看片</a>
+          <a href="#stories">一起看直播</a>
+          <a href="#stories">一起看综艺</a>
+        </div>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <div class="footer-links">
+          <a href="#faq">一起看常见问题</a>
+          <a href="#join">创建一起看房间</a>
+          <a href="#top">回到页面顶部</a>
+          <a href="mailto:hello@yiqikan.example">联系一起看团队</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一起看 · 保留所有权利</span>
+      <span>同步观影 · 连线追剧 · 直播聚会</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var burger = document.getElementById("burger");
+  var nav = document.getElementById("primary-nav");
+  burger.addEventListener("click", function(){
+    var open = nav.classList.toggle("open");
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+    burger.setAttribute("aria-label", open ? "关闭导航菜单" : "打开导航菜单");
+  });
+  nav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && nav.classList.contains("open")){
+      nav.classList.remove("open");
+      burger.setAttribute("aria-expanded","false");
+    }
+  });
+
+  /* 2. 导航高亮（滚动位置） */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll("a"));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute("href"));
+  }).filter(Boolean);
+  function syncActive(){
+    var y = window.scrollY + 120;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec.offsetTop <= y) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle("is-active", i === current);
+    });
+  }
+  window.addEventListener("scroll", syncActive, {passive:true});
+  syncActive();
+
+  /* 3. 标签筛选 */
+  var buttons = Array.prototype.slice.call(document.querySelectorAll(".chip-btn"));
+  var stories = Array.prototype.slice.call(document.querySelectorAll("#storyGrid .story"));
+  var emptyTip = document.getElementById("emptyTip");
+  function applyFilter(key){
+    var visible = 0;
+    stories.forEach(function(card){
+      var show = key === "all" || card.getAttribute("data-type") === key;
+      card.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? "none" : "block";
+  }
+  buttons.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      buttons.forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+      btn.setAttribute("aria-pressed","true");
+      applyFilter(btn.getAttribute("data-filter"));
+    });
+  });
+
+  /* 4. 点赞与收藏 */
+  var toast = document.getElementById("toast");
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+  document.addEventListener("click", function(e){
+    var likeBtn = e.target.closest("[data-like]");
+    if(likeBtn){
+      var on = likeBtn.getAttribute("aria-pressed") === "true";
+      var numEl = likeBtn.querySelector(".n");
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = on ? n - 1 : n + 1;
+      likeBtn.setAttribute("aria-pressed", on ? "false" : "true");
+      showToast(on ? "已取消点赞" : "已为这间一起看房间点赞");
+      return;
+    }
+    var favBtn = e.target.closest("[data-fav]");
+    if(favBtn){
+      var favOn = favBtn.getAttribute("aria-pressed") === "true";
+      favBtn.setAttribute("aria-pressed", favOn ? "false" : "true");
+      favBtn.textContent = favOn ? "收藏" : "已收藏";
+      showToast(favOn ? "已取消收藏" : "已收藏这间一起看房间");
+    }
+  });
+
+  /* 5. 搜索前端过滤 */
+  var input = document.getElementById("searchInput");
+  var storyCards = stories;
+  var debounce;
+  input.addEventListener("input", function(){
+    clearTimeout(debounce);
+    debounce = setTimeout(function(){
+      var kw = input.value.trim().toLowerCase();
+      var visible = 0;
+      storyCards.forEach(function(card){
+        var text = card.textContent.toLowerCase();
+        var show = !kw || text.indexOf(kw) !== -1;
+        card.style.display = show ? "" : "none";
+        if(show) visible++;
+      });
+      emptyTip.style.display = visible ? "none" : "block";
+      if(kw){
+        buttons.forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-filter") === "all" ? "true" : "false"); });
+      }
+      if(visible){
+        document.getElementById("stories").scrollIntoView({behavior:"smooth", block:"start"});
+      }
+    }, 260);
+  });
+
+  /* 6. 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    toTop.classList.toggle("show", window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* 7. 滚动显现 */
+  var revealEls = document.querySelectorAll(".reveal");
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add("in"); });
+  }
+})();
+</script>
+</body>
+</html>
